@@ -1,0 +1,6 @@
+{
+  "name": "macmac",
+  "description": "Telefonlar va quloqchinlar uchun premium, minimalist va interaktiv internet-do'kon — xuddi Apple kabi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
